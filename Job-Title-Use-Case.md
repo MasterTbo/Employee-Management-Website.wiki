@@ -11,14 +11,12 @@
 ***
 # View the Job Title Use Case
 ***
-* While in the home page
 1. Click on the job title name from the list.
 2. The job title details page will be opened with a list of all job titles.
 
 ***
 # Edit Job TitleUse Case
 ***
-* While in the home page
 1. Click on the job title name from the list.
 2. The job title details page will be opened with a list of all job titles.
 3. Click on the job title name.
@@ -29,7 +27,6 @@
 ***
 # Search Job Title Use Case
 ***
-* In the website home page
 1. Click on the search input field to set focus.
 2. Type the job title name or any details of the job title record.
 3. Press the search button or the enter key from the keyboard.
@@ -38,7 +35,6 @@
 ***
 # Delete/Remove Job Title Use case
 ***
-* While in the home page
 1. Click on the job title name from the list.
 2. The job title details page will be opened with a list of all job titles.
 3. Click on the delete button next to the job title name.
