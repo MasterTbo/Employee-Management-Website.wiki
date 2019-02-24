@@ -15,7 +15,7 @@
 2. The job title details page will be opened with a list of all job titles.
 
 ***
-# Edit Job TitleUse Case
+# Edit Job Title Use Case
 ***
 1. Click on the job title name from the list.
 2. The job title details page will be opened with a list of all job titles.
