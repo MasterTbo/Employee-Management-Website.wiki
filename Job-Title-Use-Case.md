@@ -38,4 +38,4 @@
 1. Click on the job title name from the list.
 2. The job title details page will be opened with a list of all job titles.
 3. Click on the delete button next to the job title name.
-4. Then the job title list will be reloaded page.
+4. Then the job title list will be reloaded.
