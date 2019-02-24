@@ -11,7 +11,7 @@
 7. To close the popup form without saving, click on the cancel button.
 8. The company details page will refresh and display all the company`s employees.
 
-* OR
+* **OR**
  
 1. Click on the employee tab in the menu.
 2. Click on the create new employee link.
@@ -33,7 +33,7 @@
 3. Click on the employee name.
 4. The employee details page will load with a form populated with all the employe`s details.
 5. Click Cancel to go back to the employee details.
-* OR
+* **OR**
 
    Edit the employee records.
 6. Click the save button to save all changes.
